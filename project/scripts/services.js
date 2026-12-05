@@ -22,7 +22,7 @@ const services = [
   {
     title: "QMS Design and Documentation",
     category: "start",
-    duration: "4 to 10 weeks",
+    duration: "4 to 8 weeks",
     summary: "Build a lean quality management system that fits how your business really works, with only the documents you need.",
     deliverables: ["Process map of your key activities", "Quality policy and measurable objectives", "Simple procedures, forms and records"]
   },
